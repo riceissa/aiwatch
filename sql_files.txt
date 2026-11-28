@@ -251,6 +251,7 @@ sql/positions/the-humane-league.sql
 sql/positions/theiss-research.sql
 sql/positions/the-mission-motor.sql
 sql/positions/thinking-machines.sql
+sql/positions/timaeus.sql
 sql/positions/tlon.sql
 sql/positions/training-for-good.sql
 sql/positions/tyve.sql
