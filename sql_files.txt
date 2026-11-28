@@ -254,6 +254,7 @@ sql/positions/thinking-machines.sql
 sql/positions/timaeus.sql
 sql/positions/tlon.sql
 sql/positions/training-for-good.sql
+sql/positions/transluce.sql
 sql/positions/tyve.sql
 sql/positions/umaniq.sql
 sql/positions/university-of-chicago-existential-risk-laboratory.sql
