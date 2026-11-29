@@ -140,6 +140,7 @@ sql/positions/good-forever.sql
 sql/positions/good-structures.sql
 sql/positions/goodai.sql
 sql/positions/google-deep-mind.sql
+sql/positions/gray-swan.sql
 sql/positions/gwwc.sql
 sql/positions/happier-lives-institute.sql
 sql/positions/harvard-ai-safety-team.sql
