@@ -83,6 +83,7 @@ sql/positions/charity-entrepreneurship.sql
 sql/positions/charity-science-health.sql
 sql/positions/charity-science.sql
 sql/positions/coefficient-giving.sql
+sql/positions/concordia-ai.sql
 sql/positions/condor-camp.sql
 sql/positions/conjecture.sql
 sql/positions/connect-for-animals.sql
