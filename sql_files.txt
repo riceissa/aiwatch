@@ -223,6 +223,7 @@ sql/positions/responsible-ai-institute.sql
 sql/positions/responsible-ai-network-africa.sql
 sql/positions/rethink-charity.sql
 sql/positions/rethink-priorities.sql
+sql/positions/safe-ai-forum.sql
 sql/positions/saferai.sql
 sql/positions/saving-humanity-from-homo-sapiens.sql
 sql/positions/say-forever.sql
