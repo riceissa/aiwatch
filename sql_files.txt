@@ -28,6 +28,7 @@ sql/positions/alliance-to-feed-the-earth-in-disasters-allfed.sql
 sql/positions/alter.sql
 sql/positions/alvea.sql
 sql/positions/ambitious-impact.sql
+sql/positions/americans-for-responsible-innovation.sql
 sql/positions/amf.sql
 sql/positions/anima-international.sql
 sql/positions/animal-advocacy-africa.sql
