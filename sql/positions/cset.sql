@@ -63,7 +63,7 @@ insert into positions(person, organization, title, start_date, start_date_precis
 /*...........................................Only LinkedIn positions below.......................................................................*/
     ,('Kayla Goode', 'Center for Security and Emerging Technology', 'Research Analyst', '2020-11-01', 'month', NULL, NULL, 'https://web.archive.org/web/20210308214345/https://cset.georgetown.edu/team/ https://www.linkedin.com/in/kayla-goode-63062330/', NULL, 'full-time', 'AI safety') /*current position*/
     ,('Abelardo Cruz Osorio', 'Center for Security and Emerging Technology', 'Forecaster', '2020-10-01', 'month', NULL, NULL, 'https://www.linkedin.com/in/abelardo-cruz-osorio/', NULL, NULL, 'AI safety')  /*current position*/
-    ,('Carolina Pachón', 'Center for Security and Emerging Technology', 'Executive Coordinator', '2022-10-01', 'month', NULL, NULL, 'https://www.linkedin.com/in/cpachono/ https://web.archive.org/web/20230905200533/https://cset.georgetown.edu/team/', NULL, 'Full-time', 'AI safety') /*current position*/
+    ,('Carolina Pachon', 'Center for Security and Emerging Technology', 'Executive Coordinator', '2022-10-01', 'month', NULL, NULL, 'https://www.linkedin.com/in/cpachono/ https://web.archive.org/web/20230905200533/https://cset.georgetown.edu/team/', NULL, 'Full-time', 'AI safety') /*current position*/
 
 
 
