@@ -104,6 +104,7 @@ sql/positions/effective-altruism-geneva.sql
 sql/positions/effective-ventures.sql
 sql/positions/effektiv-spenden.sql
 sql/positions/effisciences.sql
+sql/positions/eleos-ai-research.sql
 sql/positions/eleutherai.sql
 sql/positions/elicit.sql
 sql/positions/encode.sql
