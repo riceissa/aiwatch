@@ -106,6 +106,7 @@ sql/positions/effektiv-spenden.sql
 sql/positions/effisciences.sql
 sql/positions/eleutherai.sql
 sql/positions/elicit.sql
+sql/positions/encode.sql
 sql/positions/encultured-ai.sql
 sql/positions/eon-institute.sql
 sql/positions/epoch.sql
