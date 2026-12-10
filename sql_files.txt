@@ -119,6 +119,7 @@ sql/positions/farmed-animal-funders.sql
 sql/positions/farmkind.sql
 sql/positions/fathom.sql
 sql/positions/fauna-films.sql
+sql/positions/faunalytics.sql
 sql/positions/fishwelfareinitiative.org.sql
 sql/positions/flowers-laboratory.sql
 sql/positions/forecasting-research-institute.sql
