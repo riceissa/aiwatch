@@ -125,6 +125,7 @@ sql/positions/fishwelfareinitiative.org.sql
 sql/positions/flowers-laboratory.sql
 sql/positions/forecasting-research-institute.sql
 sql/positions/forethought.sql
+sql/positions/fortify-health.sql
 sql/positions/founders-pledge.sql
 sql/positions/frente-animal.sql
 sql/positions/ftx-future-fund.sql
