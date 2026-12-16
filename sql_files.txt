@@ -169,6 +169,7 @@ sql/positions/ipa.sql
 sql/positions/isomorphic-labs.sql
 sql/positions/johns-hopkins-center-for-health-security.sql
 sql/positions/lawzero.sql 
+sql/positions/lead-exposure-elimination-project.sql
 sql/positions/legal-priorities-project.sql
 sql/positions/less-death.sql
 sql/positions/lev-foundation.sql
