@@ -83,6 +83,7 @@ sql/positions/cesia.sql
 sql/positions/cfactual.sql
 sql/positions/cfar.sql
 sql/positions/chai.sql
+sql/positions/chan-zuckerberg-initiative.sql
 sql/positions/charity-entrepreneurship.sql
 sql/positions/charity-science-health.sql
 sql/positions/charity-science.sql
