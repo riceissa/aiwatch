@@ -97,6 +97,7 @@ sql/positions/convergence-analysis.sql
 sql/positions/cooperativeai.sql
 sql/positions/cornell-effective-altruism.sql
 sql/positions/cset.sql
+sql/positions/data-and-society.sql
 sql/positions/doneer-effectief.sql
 sql/positions/ea-engineers.sql
 sql/positions/ea-foundation.sql
