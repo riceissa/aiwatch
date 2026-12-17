@@ -1,0 +1,12 @@
+insert into positions(person, organization, title, start_date, start_date_precision, end_date, end_date_precision, urls, notes, ai_safety_relation, subject, employment_type, cause_area) values
+('Tyler Johnston', 'The Midas Project', 'Executive Director', NULL, NULL, NULL, NULL, 'https://web.archive.org/web/20261016065942/https://www.themidasproject.com/about https://web.archive.org/web/20261115211524/https://www.themidasproject.com/about', 'First listed in the reviewed captures on 2026-10-16.', 'position', NULL, NULL, 'AI safety'), /*Last checked Wayback snapshot is from 2026-11-15*/
+('Brittney Gallagher', 'The Midas Project', 'Vice President', NULL, NULL, NULL, NULL, 'https://web.archive.org/web/20261016065942/https://www.themidasproject.com/about https://web.archive.org/web/20261115211524/https://www.themidasproject.com/about', 'First listed in the reviewed captures on 2026-10-16.', 'position', NULL, NULL, 'AI safety'), /*Last checked Wayback snapshot is from 2026-11-15*/
+('Rory Erlich', 'The Midas Project', 'Program Manager', NULL, NULL, NULL, NULL, 'https://web.archive.org/web/20261016065942/https://www.themidasproject.com/about https://web.archive.org/web/20261115211524/https://www.themidasproject.com/about', 'First listed in the reviewed captures on 2026-10-16.', 'position', NULL, NULL, 'AI safety'), /*Last checked Wayback snapshot is from 2026-11-15*/
+('Jack Kelly', 'The Midas Project', 'Chief of Staff', NULL, NULL, NULL, NULL, 'https://web.archive.org/web/20261016065942/https://www.themidasproject.com/about https://web.archive.org/web/20261115211524/https://www.themidasproject.com/about', 'First listed in the reviewed captures on 2026-10-16.', 'position', NULL, NULL, 'AI safety'), /*Last checked Wayback snapshot is from 2026-11-15*/
+('Philip Dowdell', 'The Midas Project', 'Program Manager', NULL, NULL, NULL, NULL, 'https://web.archive.org/web/20261115211524/https://www.themidasproject.com/about', 'First listed in the reviewed captures on 2026-11-15.', 'position', NULL, NULL, 'AI safety'); /*Last checked Wayback snapshot is from 2026-11-15*/
+
+/* The Midas Project About page captures reviewed:
+https://web.archive.org/web/20261016065942/https://www.themidasproject.com/about
+https://web.archive.org/web/20261115211524/https://www.themidasproject.com/about
+Samantha Stein appears in both captures. Leighton Woodhouse appears in the November capture. The supplied text gives neither person a title.
+*/
