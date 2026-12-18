@@ -10,6 +10,7 @@ sql/positions/accelerator-for-systemic-risk-assessment.sql
 sql/positions/ace.sql
 sql/positions/ada-lovelace-institute.sql
 sql/positions/ai-challenge.sql
+sql/positions/ai-ethics-and-integrity-international-association.sql
 sql/positions/ai-for-good-foundation.sql
 sql/positions/ai-futures-fellowship.sql
 sql/positions/ai-futures-project.sql
