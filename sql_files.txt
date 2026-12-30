@@ -134,6 +134,7 @@ sql/positions/forethought.sql
 sql/positions/fortify-health.sql
 sql/positions/founders-pledge.sql
 sql/positions/frente-animal.sql
+sql/positions/frontier-model-forum.sql
 sql/positions/ftx-future-fund.sql
 sql/positions/fund-for-alignment-research.sql
 sql/positions/future-matters.sql
